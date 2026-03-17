@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="ASCII"?>
+<organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1">
+  <customUserInfoDefinitions/>
+  <users>
+    <user userName="Mayte">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Javier">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Fernando">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Fermin">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Lola">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Carlos">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Maria">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Elena">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Antonio">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+  </users>
+  <roles>
+    <role name="Representante">
+      <displayName>Representante</displayName>
+    </role>
+    <role name="Delegado">
+      <displayName>Delegado</displayName>
+    </role>
+    <role name="Miembro">
+      <displayName>Miembro</displayName>
+    </role>
+  </roles>
+  <groups>
+    <group name="Gestores">
+      <displayName>Gestores</displayName>
+    </group>
+    <group name="Istructores">
+      <displayName>Istructores</displayName>
+    </group>
+    <group name="Alumnos">
+      <displayName>Alumnos</displayName>
+    </group>
+  </groups>
+  <memberships>
+    <membership>
+      <userName>Mayte</userName>
+      <roleName>Miembro</roleName>
+      <groupName>Gestores</groupName>
+    </membership>
+    <membership>
+      <userName>Javier</userName>
+      <roleName>Miembro</roleName>
+      <groupName>Gestores</groupName>
+    </membership>
+    <membership>
+      <userName>Fernando</userName>
+      <roleName>Miembro</roleName>
+      <groupName>Istructores</groupName>
+    </membership>
+    <membership>
+      <userName>Fermin</userName>
+      <roleName>Miembro</roleName>
+      <groupName>Istructores</groupName>
+    </membership>
+    <membership>
+      <userName>Lola</userName>
+      <roleName>Miembro</roleName>
+      <groupName>Istructores</groupName>
+    </membership>
+    <membership>
+      <userName>Carlos</userName>
+      <roleName>Representante</roleName>
+      <groupName>Alumnos</groupName>
+    </membership>
+    <membership>
+      <userName>Maria</userName>
+      <roleName>Representante</roleName>
+      <groupName>Alumnos</groupName>
+    </membership>
+    <membership>
+      <userName>Elena</userName>
+      <roleName>Delegado</roleName>
+      <groupName>Alumnos</groupName>
+    </membership>
+    <membership>
+      <userName>Antonio</userName>
+      <roleName>Miembro</roleName>
+      <groupName>Alumnos</groupName>
+    </membership>
+  </memberships>
+</organization:Organization>
